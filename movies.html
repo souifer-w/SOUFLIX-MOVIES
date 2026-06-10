@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar">
+        <a class="logo" href="index.html">SOUFLIX</a>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+
+        <div class="nav-links" id="navLinks">
+          <a class="active" href="index.html">Home</a>
+          <a href="movies.html">Movies</a>
+          <a href="tv-shows.html">TV Shows</a>
+          <a href="new.html">New &amp; Popular</a>
+        </div>
+
+        <div class="nav-actions">
+          <a class="nav-icon" href="movies.html">S</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <div class="search-container">
+        <span class="search-icon" id="search"
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            height="24px"
+            viewBox="0 -960 960 960"
+            width="24px"
+            fill="#000000"
+          >
+            <path
+              d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"
+            /></svg
+        ></span>
+        <input type="text" id="searchInput" placeholder="Search movies..." />
+      </div>
+
+      <section class="content-section">
+        <h2>Trending Now</h2>
+
+        <div class="movies-grid js-movies-grids"></div>
+      </section>
+      <section class="content-section">
+        <h2>Popular Movies</h2>
+
+        <div class="movies-grid js-movies-grids2"></div>
+      </section>
+    </main>
+    <script src="script/movies.js" type="module"></script>
+  </body>
+</html>

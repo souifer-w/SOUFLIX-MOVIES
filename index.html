@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SOUFLIX Style Streaming Landing Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar">
+        <a class="logo" href="index.html">SOUFLIX</a>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+
+        <div class="nav-links" id="navLinks">
+          <a class="active" href="index.html">Home</a>
+          <a href="movies.html">Movies</a>
+          <a href="tv-shows.html">TV Shows</a>
+          <a href="new.html">New &amp; Popular</a>
+        </div>
+
+        <div class="nav-actions">
+          <a class="nav-icon" href="movies.html">S</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <p class="netflix-original">N Series</p>
+          <h1>Night Empire</h1>
+          <div class="hero-meta">
+            <span>98% Match</span>
+            <span>2026</span>
+            <span>16+</span>
+            <span>2h 14m</span>
+            <span>Ultra HD</span>
+          </div>
+          <p class="hero-copy">
+            When a vanished detective returns with a warning from the city
+            below, a powerful family must choose between protecting its empire
+            and exposing the truth.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-play" href="movies.html">Play</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section first-row" id="movies">
+        <div class="section-heading">
+          <h2>Trending Now</h2>
+          <a href="movies.html">Explore All</a>
+        </div>
+        <div class="title-row landscape-row"></div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-heading">
+          <h2>Popular Movies</h2>
+          <a href="movies.html">View More</a>
+        </div>
+        <div class="poster-grid"></div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-heading">
+          <h2>Top 10 This Week</h2>
+          <a href="new.html">See Rankings</a>
+        </div>
+        <div class="top-ten"></div>
+      </section>
+
+      <section class="content-section" id="new">
+        <div class="section-heading">
+          <h2>TV Shows</h2>
+          <a href="tv-shows.html">Recently Added</a>
+        </div>
+        <div class="poster-grid js-poster"></div>
+      </section>
+
+      <section class="content-section" id="list">
+        <div class="section-heading">
+          <h2>Browse by Category</h2>
+          <a href="new.html">All Genres</a>
+        </div>
+        <div class="category-grid"></div>
+      </section>
+
+      <section class="subscription">
+        <div>
+          <p>Watch everywhere. Cancel anytime.</p>
+          <h2>Unlimited movies, TV shows, and more.</h2>
+        </div>
+        <a class="button button-play" href="#"><span></span>Get Started</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <a class="logo" href="#home">NETFLIX</a>
+        <p>
+          Static portfolio concept inspired by premium streaming interfaces.
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="#">FAQ</a>
+        <a href="#">Help Center</a>
+        <a href="#">Media Center</a>
+        <a href="#">Jobs</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Privacy</a>
+      </div>
+      <div class="footer-socials">
+        <a href="#" aria-label="Facebook">F</a>
+        <a href="#" aria-label="Instagram">I</a>
+        <a href="#" aria-label="X">X</a>
+        <a href="#" aria-label="YouTube">Y</a>
+      </div>
+      <p class="contact">Contact: support@example.com &bull; +1 800 555 0199</p>
+      <p class="copyright">
+        &copy; 2026 Netflix style landing page. All rights reserved.
+      </p>
+    </footer>
+    <script src="script/index.js" type="module"></script>
+  </body>
+</html>

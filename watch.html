@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WATCH-MOVIE</title>
+
+    <link rel="stylesheet" href="watch.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <nav class="navbar">
+        <a class="logo" href="index.html">SOUFLIX</a>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+
+        <div class="nav-links" id="navLinks">
+          <a class="active" href="index.html">Home</a>
+          <a href="movies.html">Movies</a>
+          <a href="tv-shows.html">TV Shows</a>
+          <a href="new.html">New &amp; Popular</a>
+        </div>
+
+        <div class="nav-actions">
+          <a class="nav-icon" href="movies.html">S</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- HERO MOVIE -->
+    <div class="hero" id="hero">
+      <div class="overlay"></div>
+
+      <div class="hero-content">
+        <h1 id="title"></h1>
+
+        <div class="rating" id="rating"></div>
+
+        <p id="description"></p>
+
+        <!-- ✅ TRAILER ADDED HERE -->
+        <div id="trailer"></div>
+
+        <div class="hero-buttons">
+          <button class="watch-btn js-watch-btn">▶ Watch Now</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- MORE MOVIES -->
+    <section class="section">
+      <h2>Movies You May Like</h2>
+      <div class="grid"></div>
+    </section>
+
+    <script src="script/watch.js" type="module"></script>
+  </body>
+</html>
